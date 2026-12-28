@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Submit a complaint | Complaint Management System</title>
+    <base href="__APP_BASE__">
+    <link rel="stylesheet" href="css/style.css">
+    <script defer src="scripts/app.js"></script>
+</head>
+<body>
+<header class="site-header"><a class="brand" href="index.php">Complaint System</a><nav id="siteNav"></nav></header>
+<main class="container"><div id="alerts"></div>
+    <div class="page-intro"><h1>Submit a Complaint</h1><p class="muted">Share clear details so the team can investigate your concern.</p></div>
+    <div class="complaint-layout">
+        <section class="content-card complaint-form-card">
+            <form id="complaintForm" enctype="multipart/form-data">
+                <label>Category<select name="category_id" id="categoryId" required><option value="">Select a category</option></select></label>
+                <label>Subject<input name="subject" maxlength="150" placeholder="Enter subject" required></label>
+                <label>Description<textarea name="description" rows="7" placeholder="Describe your complaint in detail..." required></textarea></label>
+                <label>Upload Image (Optional, max 5 MB)<input type="file" name="image" accept="image/jpeg,image/png,image/gif,image/webp"></label>
+                <button class="button auth-submit" type="submit">➤ &nbsp; Submit Complaint</button>
+            </form>
+        </section>
+        <aside class="notice-card">
+            <h2><span aria-hidden="true">ⓘ</span> Note</h2>
+            <p>Please provide accurate information so we can review your complaint and respond as quickly as possible.</p>
+        </aside>
+    </div>
+</main>
+<footer class="site-footer">Complaint Management System</footer>
+</body>
+</html>

@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Complaint details | Complaint Management System</title>
+    <base href="__APP_BASE__">
+    <link rel="stylesheet" href="css/style.css">
+    <script defer src="scripts/app.js"></script>
+</head>
+<body>
+<header class="site-header"><a class="brand" href="index.php">Complaint System</a><nav id="siteNav"></nav></header>
+<main class="container"><div id="alerts"></div>
+    <div class="section-heading"><h1 id="complaintSubject"></h1><span id="complaintStatus"></span></div>
+    <section class="content-card">
+        <dl class="details-grid"><dt>Category</dt><dd id="complaintCategory"></dd><dt>Submitted</dt><dd id="complaintCreated"></dd><dt>Last updated</dt><dd id="complaintUpdated"></dd></dl>
+        <h2>Description</h2><p class="preserve-lines" id="complaintDescription"></p><div id="complaintImage"></div>
+    </section>
+    <section class="content-card"><h2>Updates from the team</h2><div id="responseHistory"></div></section>
+    <p><a href="user/my_complaints.php">&larr; Back to my complaints</a></p>
+</main>
+<footer class="site-footer">Complaint Management System</footer>
+</body>
+</html>

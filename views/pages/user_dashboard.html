@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Dashboard | Complaint Management System</title>
+    <base href="__APP_BASE__">
+    <link rel="stylesheet" href="css/style.css">
+    <script defer src="scripts/app.js"></script>
+</head>
+<body>
+<header class="site-header"><a class="brand" href="index.php">Complaint System</a><nav id="siteNav"></nav></header>
+<main class="container"><div id="alerts"></div>
+    <h1>Hello, <span id="userFirstName"></span></h1>
+    <p class="muted">Track your complaints and updates from the administration team.</p>
+    <div class="stats-grid">
+        <div class="stat-card"><span>Total complaints</span><strong data-count="total">0</strong></div>
+        <div class="stat-card"><span>Pending</span><strong data-count="pending">0</strong></div>
+        <div class="stat-card"><span>In progress</span><strong data-count="progress">0</strong></div>
+        <div class="stat-card"><span>Resolved</span><strong data-count="resolved">0</strong></div>
+    </div>
+    <div class="section-heading"><h2>Recent complaints</h2><a class="button button-small" href="user/submit_complaint.php">New complaint</a></div>
+    <div class="table-wrap"><table><thead><tr><th>Subject</th><th>Category</th><th>Status</th><th>Date</th></tr></thead><tbody id="recentComplaints"></tbody></table></div>
+</main>
+<footer class="site-footer">Complaint Management System</footer>
+</body>
+</html>

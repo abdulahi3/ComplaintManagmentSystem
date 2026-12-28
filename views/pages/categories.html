@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Manage categories | Complaint Management System</title>
+    <base href="__APP_BASE__">
+    <link rel="stylesheet" href="css/style.css">
+    <script defer src="scripts/app.js"></script>
+</head>
+<body>
+<header class="site-header"><a class="brand" href="index.php">Complaint System</a><nav id="siteNav"></nav></header>
+<main class="container"><div id="alerts"></div>
+    <h1>Categories</h1>
+    <section class="content-card">
+        <h2 id="categoryFormHeading">Add category</h2>
+        <form id="categoryForm">
+            <input type="hidden" name="category_id">
+            <label>Category name<input name="category_name" maxlength="100" required></label>
+            <label>Description<textarea name="description" rows="3"></textarea></label>
+            <button class="button" type="submit" id="categorySubmit">Add category</button>
+            <a class="button button-secondary" id="cancelCategoryEdit" href="admin/categories.php" hidden>Cancel</a>
+        </form>
+    </section>
+    <div class="table-wrap"><table><thead><tr><th>Category</th><th>Description</th><th>Complaints</th><th>Actions</th></tr></thead><tbody id="categoryRows"></tbody></table></div>
+</main>
+<footer class="site-footer">Complaint Management System</footer>
+</body>
+</html>

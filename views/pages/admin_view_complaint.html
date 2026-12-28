@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Manage complaint | Complaint Management System</title>
+    <base href="__APP_BASE__">
+    <link rel="stylesheet" href="css/style.css">
+    <script defer src="scripts/app.js"></script>
+</head>
+<body>
+<header class="site-header"><a class="brand" href="index.php">Complaint System</a><nav id="siteNav"></nav></header>
+<main class="container"><div id="alerts"></div>
+    <div class="section-heading"><h1 id="complaintSubject"></h1><span id="complaintStatus"></span></div>
+    <section class="content-card">
+        <dl class="details-grid"><dt>Submitted by</dt><dd id="complaintUser"></dd><dt>Category</dt><dd id="complaintCategory"></dd><dt>Submitted</dt><dd id="complaintCreated"></dd><dt>Last updated</dt><dd id="complaintUpdated"></dd></dl>
+        <h2>Description</h2><p class="preserve-lines" id="complaintDescription"></p><div id="complaintImage"></div>
+        <form id="statusForm" class="inline-controls">
+            <input type="hidden" name="complaint_id">
+            <label>Status<select name="status"><option value="pending">Pending</option><option value="in progress">In progress</option><option value="resolved">Resolved</option><option value="rejected">Rejected</option></select></label>
+            <button class="button button-small" type="submit">Update status</button>
+        </form>
+    </section>
+    <section class="content-card"><h2>Response history</h2><div id="responseHistory"></div></section>
+    <section class="content-card">
+        <h2>Add a response</h2>
+        <form id="responseForm"><input type="hidden" name="complaint_id"><label>Message<textarea name="response_message" rows="4" required></textarea></label><button class="button" type="submit">Send response</button></form>
+    </section>
+</main>
+<footer class="site-footer">Complaint Management System</footer>
+</body>
+</html>
