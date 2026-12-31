@@ -1,6 +1,6 @@
 # Online Complaint Management System
- Group: Group 5
-  Group Members: 
+Group: Group 5
+Group Members: 
 Abdullahi Yasin Abdullahi
 
 Hamdi Ahmed Mohamed
