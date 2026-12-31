@@ -1,13 +1,13 @@
 # Online Complaint Management System
-# Group: Group 5
-# Group Members: 
-Abdullahi Yasin Abdullahi;
+ Group: Group 5
+  Group Members: 
+Abdullahi Yasin Abdullahi
 
-Hamdi Ahmed Mohamed;
+Hamdi Ahmed Mohamed
 
-Aisha Elmi Nor;
+Aisha Elmi Nor
 
-Musab Abdi Hagar;
+Musab Abdi Hagar
 
 
 A PHP/MySQL application for submitting and tracking complaints, with separate user and administrator workflows.
